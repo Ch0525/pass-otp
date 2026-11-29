@@ -33,12 +33,17 @@ tests: $(T)
 $(T):
 	@$@ $(PASS_TEST_OPTS)
 
+SHELL_FILES = ${EXT}.bash tests/commons tests/results tests/xclip tests/fake-* tests/*.sh
+
 lint:
-	shellcheck --shell=bash ${EXT}.bash tests/commons tests/results tests/xclip tests/fake-* tests/*.sh
+	shellcheck --shell=bash ${SHELL_FILES}
+
+fmt:
+	shfmt -ln bash -d ${SHELL_FILES}
 
 docs:
 	@pandoc -t man -s -o share/man/man1/pass-${EXT}.1 share/man/man1/pass-${EXT}.md
 
 check: lint tests docs
 
-.PHONY: install tests $(T) lint check
+.PHONY: install tests $(T) lint fmt check
