@@ -39,7 +39,7 @@ lint:
 	shellcheck --shell=bash ${SHELL_FILES}
 
 fmt:
-	shfmt -ln bash -d ${SHELL_FILES}
+	shfmt --language-dialect bash -d ${SHELL_FILES}
 
 docs:
 	@pandoc -t man -s -o share/man/man1/pass-${EXT}.1 share/man/man1/pass-${EXT}.md
