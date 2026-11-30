@@ -33,7 +33,7 @@ tests: $(T)
 $(T):
 	@$@ $(PASS_TEST_OPTS)
 
-SHELL_FILES = ${EXT}.bash tests/commons tests/results tests/xclip tests/fake-* tests/*.sh
+SHELL_FILES = ${EXT}.bash tests/commons tests/extension tests/results tests/xclip tests/fake-* tests/*.sh
 
 lint:
 	shellcheck --shell=bash ${SHELL_FILES}
