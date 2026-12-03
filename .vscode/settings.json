@@ -9,5 +9,7 @@
     "gitlens.launchpad.indicator.icon": "group",
     "gitlens.launchpad.indicator.label": "item",
     "gitlens.terminalLinks.showIn": "graph",
-    "gitlens.views.scm.grouped.default": "branches"
+    "gitlens.views.scm.grouped.default": "branches",
+    "chat.agent.sandbox.network.allowLocalNetwork": true,
+    "chat.agent.sandbox.retryWithAllowNetworkRequests": false
 }

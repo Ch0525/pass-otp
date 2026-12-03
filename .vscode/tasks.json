@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run tests and lint",
+      "type": "shell",
+      "command": "make check",
+      "inAgents": true
+    },
+    {
+      "label": "Install pass-otp",
+      "type": "shell",
+      "command": "sudo make install",
+      "inAgents": true
+    }
+  ]
+}
