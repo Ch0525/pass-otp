@@ -8,5 +8,6 @@
     "gitlens.launchpad.staleThreshold": 1,
     "gitlens.launchpad.indicator.icon": "group",
     "gitlens.launchpad.indicator.label": "item",
-    "gitlens.terminalLinks.showIn": "graph"
+    "gitlens.terminalLinks.showIn": "graph",
+    "gitlens.views.scm.grouped.default": "branches"
 }
